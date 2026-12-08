@@ -32,4 +32,4 @@ path() {
 	fi
 }
 
-path | mew -e "$@"
+path | ~/src/mew/./mew -e "$@"
